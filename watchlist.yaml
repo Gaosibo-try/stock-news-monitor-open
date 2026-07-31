@@ -1,0 +1,6 @@
+# Replace these examples with the symbols you want to monitor.
+tickers:
+  - AAPL
+  - NVDA
+  - TSLA
+
