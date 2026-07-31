@@ -23,8 +23,8 @@
 ## 快速开始
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/stock-news-monitor.git
-cd stock-news-monitor
+git clone https://github.com/Gaosibo-try/stock-news-monitor-open.git
+cd stock-news-monitor-open
 python -m venv .venv
 ```
 
